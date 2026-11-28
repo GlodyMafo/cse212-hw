@@ -112,8 +112,6 @@ public static class Recursion
 
         // TODO Start Problem 3
 
-        remember ??= new Dictionary<int, decimal>();
-
         if (remember.TryGetValue(s, out decimal cached))
         {
             return cached;
